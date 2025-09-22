@@ -1,0 +1,7 @@
+streamlit>=1.49.0
+pandas>=1.4.0
+plotly>=5.0.0
+openai>=1.0.0
+groq>=0.31.0
+python-dotenv>=1.0.0
+faker>=15.0.0

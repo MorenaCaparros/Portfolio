@@ -1,0 +1,1281 @@
+empleado_id,nombre,departamento,posicion,mes,ausencias,rotacion,capacitaciones_completadas,satisfaccion,horas_extra,salario,antiguedad_meses
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-01,0,0,2,4,11,47479,1
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-01,0,0,0,4,10,84041,1
+E0016,Esteban Cruz Colomer,IT,QA,2023-01,5,0,6,4,10,66026,3
+E0033,Gilberto Maestre Gual,IT,QA,2023-01,3,0,3,4,17,63891,0
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-01,2,0,3,3,10,50884,0
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-01,3,0,0,4,5,77042,0
+E0055,Gerónimo Peñas,Marketing,Designer,2023-01,2,0,4,5,6,17628,1
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-01,2,0,0,4,4,38728,0
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-01,0,0,0,5,4,62064,2
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-01,0,0,3,5,3,29084,0
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-01,4,0,2,4,2,43613,1
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-01,0,0,3,5,4,55943,2
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-01,1,0,3,4,2,54950,0
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-01,2,0,1,4,5,39468,3
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-01,0,0,4,4,5,64291,0
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-01,1,0,5,4,3,70240,1
+E0124,Hernando Águila Cuevas,Ventas,Sales Manager,2023-01,1,0,3,4,2,64346,0
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-01,1,0,0,4,5,57240,2
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-01,1,0,2,4,1,51314,0
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-01,1,0,1,4,5,41820,1
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-01,3,0,2,4,2,22661,1
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-02,2,0,1,5,7,47479,2
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-02,2,0,1,4,8,84041,2
+E0016,Esteban Cruz Colomer,IT,QA,2023-02,1,0,3,5,13,66026,4
+E0033,Gilberto Maestre Gual,IT,QA,2023-02,3,0,1,4,6,63891,1
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-02,7,0,2,3,7,50884,1
+E0039,Amaya Calderón Carrasco,IT,QA,2023-02,3,0,2,3,3,47778,0
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-02,1,0,2,5,12,77042,1
+E0049,Chus Grau Oller,Marketing,SEO Specialist,2023-02,2,0,1,4,7,45583,0
+E0055,Gerónimo Peñas,Marketing,Designer,2023-02,1,0,1,5,3,17628,2
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-02,0,0,2,4,5,38728,1
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-02,0,0,3,4,5,62064,3
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-02,1,0,5,5,1,29084,1
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-02,0,0,2,4,6,43613,2
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-02,0,0,5,4,4,55943,3
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-02,4,0,4,4,5,44265,0
+E0094,Piedad Cuéllar Galán,Ventas,Business Development,2023-02,3,0,0,4,1,44587,0
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-02,3,0,3,5,4,54950,1
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-02,4,0,3,4,4,39468,4
+E0100,Virginia Amigó García,Ventas,Business Development,2023-02,3,0,3,4,6,36266,0
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-02,2,0,1,4,2,64291,1
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-02,2,0,2,4,3,70240,2
+E0124,Hernando Águila Cuevas,Ventas,Sales Manager,2023-02,2,0,2,4,6,64346,1
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-02,1,0,1,5,4,68100,0
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-02,1,0,3,4,8,53238,0
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-02,3,0,4,4,0,56227,0
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-02,2,0,0,4,3,57240,3
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-02,3,0,3,4,1,51314,1
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-02,2,0,2,4,7,41820,2
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-02,3,0,1,4,2,22661,2
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-03,3,0,2,4,11,47479,3
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-03,1,0,2,3,11,84041,3
+E0016,Esteban Cruz Colomer,IT,QA,2023-03,0,0,1,4,10,66026,5
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-03,1,0,1,4,8,87610,0
+E0033,Gilberto Maestre Gual,IT,QA,2023-03,2,0,2,5,12,63891,2
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-03,1,0,2,5,11,50884,2
+E0039,Amaya Calderón Carrasco,IT,QA,2023-03,1,0,4,4,11,47778,1
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-03,2,0,3,4,4,77042,2
+E0049,Chus Grau Oller,Marketing,SEO Specialist,2023-03,1,0,4,4,8,45583,1
+E0055,Gerónimo Peñas,Marketing,Designer,2023-03,0,0,1,4,4,17628,3
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-03,2,0,3,5,2,38728,2
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-03,0,0,3,5,5,62064,4
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-03,1,0,1,4,2,29084,2
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-03,0,0,1,4,4,43613,3
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-03,0,0,3,4,8,55943,4
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-03,3,0,0,4,5,44265,0
+E0094,Piedad Cuéllar Galán,Ventas,Business Development,2023-03,2,0,2,4,2,44587,1
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-03,1,0,2,5,7,54950,2
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-03,2,0,0,4,2,39468,5
+E0100,Virginia Amigó García,Ventas,Business Development,2023-03,0,0,1,4,5,36266,1
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-03,5,0,1,4,1,64291,2
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-03,1,0,1,4,8,70240,3
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-03,1,0,0,4,3,36427,0
+E0124,Hernando Águila Cuevas,Ventas,Sales Manager,2023-03,1,0,5,4,6,64346,2
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-03,4,0,0,4,2,68100,1
+E0167,Nuria del España,Finanzas,Finance Manager,2023-03,0,0,4,5,11,48958,0
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-03,1,0,2,4,5,53238,1
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-03,0,0,1,4,1,56227,1
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-03,3,0,4,4,4,57240,4
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-03,0,0,0,3,4,51314,2
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-03,2,0,3,5,3,41820,3
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-03,3,0,1,4,6,22661,3
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-04,1,0,0,4,6,47479,4
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-04,2,0,0,4,10,84041,4
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-04,1,0,1,5,11,67927,0
+E0016,Esteban Cruz Colomer,IT,QA,2023-04,2,0,3,4,8,66026,6
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-04,1,0,1,4,9,87610,1
+E0033,Gilberto Maestre Gual,IT,QA,2023-04,1,0,3,4,10,63891,3
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-04,1,0,1,4,5,50884,3
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-04,1,0,2,4,11,60856,0
+E0039,Amaya Calderón Carrasco,IT,QA,2023-04,0,0,0,4,10,47778,2
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-04,1,0,3,5,5,77042,3
+E0049,Chus Grau Oller,Marketing,SEO Specialist,2023-04,2,0,1,4,4,45583,2
+E0055,Gerónimo Peñas,Marketing,Designer,2023-04,1,0,1,4,3,17628,4
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-04,1,0,2,4,3,38728,3
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-04,5,0,2,4,4,62064,5
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-04,2,0,3,5,3,29084,3
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-04,0,0,1,4,4,43613,4
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-04,1,0,1,4,6,55943,5
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-04,1,0,0,4,5,44265,2
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-04,1,0,0,4,4,66698,0
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-04,1,0,0,4,4,58393,0
+E0094,Piedad Cuéllar Galán,Ventas,Business Development,2023-04,2,1,1,4,4,44587,2
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-04,0,0,1,4,8,54950,3
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-04,1,0,1,4,5,39468,6
+E0100,Virginia Amigó García,Ventas,Business Development,2023-04,2,0,1,4,1,36266,2
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-04,1,0,0,5,5,64291,3
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-04,2,0,0,4,7,70240,4
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-04,3,0,2,4,6,36427,1
+E0124,Hernando Águila Cuevas,Ventas,Sales Manager,2023-04,1,1,1,4,4,64346,3
+E0128,Américo Mora,Ventas,Sales Manager,2023-04,1,0,1,4,5,27318,0
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-04,0,0,1,5,8,68100,2
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-04,1,0,2,4,9,60949,0
+E0167,Nuria del España,Finanzas,Finance Manager,2023-04,3,0,2,4,8,48958,1
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-04,2,0,3,5,7,53238,2
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-04,1,0,0,3,3,67073,0
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-04,2,0,0,4,4,56227,2
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-04,2,0,2,4,5,57240,5
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-04,1,0,2,4,2,67234,0
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-04,2,0,1,4,5,51314,3
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-04,1,0,0,3,4,41820,4
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-04,3,0,2,4,5,22661,4
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-05,0,0,2,4,7,47479,5
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-05,2,0,1,4,5,84041,5
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-05,0,0,1,4,10,67927,1
+E0016,Esteban Cruz Colomer,IT,QA,2023-05,3,0,1,4,12,66026,7
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-05,2,0,1,4,8,87610,2
+E0033,Gilberto Maestre Gual,IT,QA,2023-05,3,0,4,4,3,63891,4
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-05,2,0,0,5,13,50884,4
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-05,1,0,3,5,7,60856,1
+E0039,Amaya Calderón Carrasco,IT,QA,2023-05,0,0,2,4,7,47778,3
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-05,1,0,2,4,7,77042,4
+E0049,Chus Grau Oller,Marketing,SEO Specialist,2023-05,1,0,2,5,1,45583,3
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-05,1,0,0,4,5,38825,0
+E0055,Gerónimo Peñas,Marketing,Designer,2023-05,0,0,1,5,5,17628,5
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-05,1,0,2,4,5,38728,4
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-05,0,0,1,4,5,62064,6
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-05,7,0,2,5,1,29084,4
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-05,1,0,1,4,5,43613,5
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-05,1,0,2,4,4,55943,6
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-05,5,0,1,3,6,44265,3
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-05,0,0,2,4,5,66698,1
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-05,0,0,1,4,7,58393,1
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-05,2,0,1,4,4,54950,4
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-05,1,0,2,3,2,39468,7
+E0100,Virginia Amigó García,Ventas,Business Development,2023-05,0,0,1,3,4,36266,3
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-05,1,0,1,4,5,38129,0
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-05,2,0,2,4,4,64291,4
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-05,2,0,2,4,4,71180,0
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-05,1,0,2,4,2,70240,5
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-05,1,0,1,4,2,36427,2
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-05,2,0,1,4,4,54318,0
+E0128,Américo Mora,Ventas,Sales Manager,2023-05,3,0,0,3,3,27318,1
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-05,2,0,1,4,9,64350,0
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-05,2,0,2,5,4,68100,3
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-05,0,0,1,4,6,60949,1
+E0167,Nuria del España,Finanzas,Finance Manager,2023-05,0,0,0,4,14,48958,2
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-05,1,0,1,3,4,53238,3
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-05,3,0,1,4,8,67073,1
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-05,2,0,3,5,3,56227,3
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-05,0,0,1,4,3,57240,6
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-05,2,0,1,4,7,67234,1
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-05,2,0,2,5,7,51314,4
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-05,3,0,1,4,5,41820,5
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-05,3,0,0,4,4,22661,5
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-06,0,0,0,5,5,56752,0
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-06,0,0,3,4,10,47479,6
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-06,2,0,0,3,3,84041,6
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-06,0,0,2,4,6,65451,0
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-06,1,0,1,4,6,67927,2
+E0016,Esteban Cruz Colomer,IT,QA,2023-06,0,0,1,4,4,66026,8
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-06,5,0,1,4,9,87610,3
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-06,3,0,2,4,7,51539,0
+E0033,Gilberto Maestre Gual,IT,QA,2023-06,3,0,2,3,10,63891,5
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-06,1,0,2,4,6,50884,5
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-06,2,0,1,4,13,60856,2
+E0039,Amaya Calderón Carrasco,IT,QA,2023-06,1,0,0,4,12,47778,4
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-06,2,0,1,5,9,77042,5
+E0049,Chus Grau Oller,Marketing,SEO Specialist,2023-06,0,1,1,5,7,45583,4
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-06,1,0,1,4,4,38825,1
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-06,2,0,1,5,5,10861,0
+E0055,Gerónimo Peñas,Marketing,Designer,2023-06,2,0,1,4,10,17628,6
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-06,1,0,0,4,6,38728,5
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-06,3,0,0,5,4,62064,7
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-06,2,0,2,5,5,50152,0
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-06,0,0,2,5,3,29084,5
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-06,0,0,1,4,8,43613,6
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-06,2,0,2,4,0,55943,7
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-06,0,0,0,4,3,44265,4
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-06,0,0,2,4,4,66698,2
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-06,2,0,1,4,2,58393,2
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-06,2,0,1,4,2,35184,0
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-06,1,0,1,4,2,54950,5
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-06,1,0,1,4,4,39468,8
+E0100,Virginia Amigó García,Ventas,Business Development,2023-06,1,0,1,4,4,36266,4
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-06,0,0,1,4,1,38129,1
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-06,1,0,0,4,5,64291,5
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-06,1,0,0,4,4,56965,0
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-06,2,0,3,4,3,71180,1
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-06,3,0,1,4,2,70240,6
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-06,0,0,1,4,6,36427,3
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-06,1,0,0,4,6,54318,1
+E0128,Américo Mora,Ventas,Sales Manager,2023-06,1,1,1,5,3,27318,2
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-06,1,0,3,4,6,64350,1
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-06,1,0,0,5,5,68100,4
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-06,0,0,3,5,4,36636,0
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-06,1,0,2,4,4,60949,2
+E0167,Nuria del España,Finanzas,Finance Manager,2023-06,1,0,2,4,9,48958,3
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-06,0,0,0,4,11,53238,4
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-06,1,0,2,5,2,67073,2
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-06,1,0,1,4,6,56227,4
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-06,1,0,3,4,1,57240,7
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-06,2,0,1,4,5,73028,0
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-06,3,0,0,5,7,67234,2
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-06,1,0,1,4,6,51314,5
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-06,2,0,0,4,4,41820,6
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-06,0,0,1,4,2,22661,6
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-06,3,0,5,5,2,56914,0
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-07,1,0,2,4,12,56752,1
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-07,1,0,3,4,8,47479,7
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-07,2,0,1,4,11,84041,7
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-07,2,0,1,4,4,65451,1
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-07,4,0,0,5,10,67927,3
+E0016,Esteban Cruz Colomer,IT,QA,2023-07,1,0,1,4,10,66026,9
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-07,2,0,1,4,2,87610,4
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-07,5,0,1,4,7,51539,1
+E0033,Gilberto Maestre Gual,IT,QA,2023-07,0,0,1,4,4,63891,6
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-07,0,0,0,5,8,50884,6
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-07,0,0,1,4,7,60856,3
+E0039,Amaya Calderón Carrasco,IT,QA,2023-07,3,0,2,5,6,47778,5
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-07,1,0,0,5,9,77042,6
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-07,2,0,0,5,5,38825,2
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-07,1,0,1,5,1,10861,1
+E0055,Gerónimo Peñas,Marketing,Designer,2023-07,3,0,1,4,4,17628,7
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-07,1,0,1,4,3,38728,6
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-07,2,0,1,4,4,32261,0
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-07,3,0,0,5,4,62064,8
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-07,4,0,2,3,4,50152,1
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-07,1,0,0,4,7,29084,6
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-07,0,0,0,4,2,43613,7
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-07,0,0,2,4,2,55943,8
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-07,1,0,2,4,3,44265,5
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-07,1,0,1,4,3,66698,3
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-07,0,0,1,4,6,58393,3
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-07,1,0,1,4,12,35184,1
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-07,0,0,0,3,5,54950,6
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-07,1,0,2,4,4,39468,9
+E0100,Virginia Amigó García,Ventas,Business Development,2023-07,3,0,0,4,5,36266,5
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-07,1,0,0,4,4,38129,2
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-07,3,0,3,4,8,64291,6
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-07,0,0,1,4,6,56965,1
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-07,3,0,2,3,4,71180,2
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-07,2,0,1,4,3,70240,7
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-07,2,0,2,4,4,36427,4
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-07,1,0,1,4,8,54318,2
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-07,1,0,2,5,4,64350,2
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-07,0,0,0,5,4,17814,0
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-07,4,0,3,4,6,68100,5
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-07,2,0,3,5,6,36636,1
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-07,2,0,0,4,8,60949,3
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-07,2,0,1,4,10,39684,0
+E0167,Nuria del España,Finanzas,Finance Manager,2023-07,2,0,0,4,11,48958,4
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-07,0,0,1,4,9,53238,5
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-07,1,0,0,4,4,67073,3
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-07,1,0,2,4,4,56227,5
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-07,0,0,0,4,6,57240,8
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-07,2,0,1,3,4,73028,1
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-07,2,0,2,4,8,43529,0
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-07,2,0,0,3,2,67234,3
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-07,0,0,3,5,3,51314,6
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-07,1,0,0,4,4,59935,0
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-07,1,0,2,4,5,41820,7
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-07,0,0,3,4,3,22661,7
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-07,1,0,1,4,2,56914,1
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2023-08,1,0,0,4,5,65477,0
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-08,3,0,0,4,10,56752,2
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2023-08,0,0,2,4,9,61093,0
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-08,2,0,1,4,7,47479,8
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-08,0,0,2,4,6,84041,8
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-08,1,0,1,4,4,65451,2
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-08,1,0,0,5,16,67927,4
+E0016,Esteban Cruz Colomer,IT,QA,2023-08,2,0,2,5,7,66026,10
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-08,1,0,0,4,6,87610,5
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-08,0,0,2,4,11,51539,2
+E0033,Gilberto Maestre Gual,IT,QA,2023-08,2,0,1,4,10,63891,7
+E0036,Cándido Lluch Vigil,IT,Desarrollador Jr,2023-08,3,1,2,4,8,50884,7
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-08,2,0,1,4,7,60856,4
+E0039,Amaya Calderón Carrasco,IT,QA,2023-08,2,0,0,4,8,47778,6
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-08,2,0,2,5,10,77042,7
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-08,0,0,0,5,6,38825,3
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-08,2,0,1,4,6,10861,2
+E0055,Gerónimo Peñas,Marketing,Designer,2023-08,1,0,2,4,2,17628,8
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-08,2,0,3,4,5,38728,7
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-08,1,0,0,4,1,32261,2
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-08,0,0,3,4,4,62064,9
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-08,3,0,2,4,2,50152,2
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-08,2,0,2,5,4,29084,7
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-08,0,0,1,3,4,43613,8
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-08,0,0,1,5,7,55943,9
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-08,0,0,2,4,2,44265,6
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-08,2,0,2,4,3,66698,4
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-08,1,0,1,4,2,58393,4
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-08,0,0,1,4,1,35184,2
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-08,2,0,1,4,5,54950,7
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-08,1,0,2,3,6,39468,10
+E0100,Virginia Amigó García,Ventas,Business Development,2023-08,1,0,0,4,6,36266,6
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-08,1,0,3,4,3,38129,3
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-08,0,0,1,4,6,64291,7
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-08,3,0,1,4,6,56965,2
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-08,2,0,0,4,6,71180,3
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-08,3,0,1,4,3,70240,8
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-08,1,0,1,4,4,36427,5
+E0122,Cruz Somoza,Ventas,Business Development,2023-08,0,0,3,4,3,43567,0
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-08,1,0,1,4,4,54318,3
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2023-08,1,0,2,3,5,63888,0
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2023-08,1,0,1,4,6,43497,1
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-08,1,0,1,4,4,64350,3
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-08,2,0,0,4,5,17814,1
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-08,1,0,0,4,6,68100,6
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-08,1,0,1,5,4,36636,2
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2023-08,2,0,1,4,2,37737,0
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-08,1,0,2,4,5,60949,4
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-08,3,0,2,4,8,39684,1
+E0167,Nuria del España,Finanzas,Finance Manager,2023-08,1,0,1,4,11,48958,5
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-08,1,0,1,4,9,53238,6
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-08,0,0,0,4,4,67073,4
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-08,1,0,1,4,2,56227,6
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-08,3,0,1,4,8,57240,9
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-08,1,0,2,3,3,73028,2
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-08,1,0,1,4,4,43529,1
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-08,2,0,1,3,2,67234,4
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-08,3,0,1,4,4,51314,7
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-08,4,0,0,4,3,59935,1
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2023-08,3,0,2,4,7,54286,0
+E0201,Abigaíl Querol,Operaciones,Analyst,2023-08,0,0,1,4,5,54531,0
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-08,2,0,2,4,2,41820,8
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-08,2,0,2,4,0,22661,9
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-08,2,0,0,3,4,56914,2
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2023-09,1,0,1,3,9,65477,1
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-09,0,0,2,4,10,56752,3
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2023-09,0,0,0,4,9,61093,1
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2023-09,0,0,1,5,8,78518,0
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-09,2,0,1,4,7,47479,9
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-09,5,0,1,4,6,84041,9
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-09,2,0,4,4,3,65451,3
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-09,0,0,3,4,7,67927,5
+E0016,Esteban Cruz Colomer,IT,QA,2023-09,3,0,2,4,10,66026,11
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-09,2,0,2,4,5,87610,6
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-09,1,0,1,5,11,51539,3
+E0033,Gilberto Maestre Gual,IT,QA,2023-09,0,0,2,5,5,63891,8
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-09,1,0,2,4,8,60856,5
+E0039,Amaya Calderón Carrasco,IT,QA,2023-09,2,0,1,4,6,47778,7
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-09,1,0,2,5,9,77042,8
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-09,1,0,0,4,5,38825,4
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-09,0,0,1,4,6,10861,3
+E0055,Gerónimo Peñas,Marketing,Designer,2023-09,1,0,1,4,2,17628,9
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-09,0,0,1,4,4,38728,8
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-09,0,0,1,4,5,32261,3
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-09,4,0,2,4,4,62064,10
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-09,3,0,0,5,4,50152,3
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-09,3,0,1,5,7,29084,8
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-09,4,0,1,4,8,43613,9
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-09,1,0,0,4,5,55943,10
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-09,0,0,0,4,4,44265,7
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-09,0,0,1,4,3,66698,5
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-09,5,0,2,3,5,58393,5
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-09,1,0,0,4,5,35184,3
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-09,0,0,2,4,2,54950,8
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-09,2,0,0,4,4,39468,11
+E0100,Virginia Amigó García,Ventas,Business Development,2023-09,1,0,1,4,6,36266,7
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-09,2,0,1,4,3,38129,4
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-09,2,0,2,4,2,64291,8
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2023-09,1,0,1,4,4,22585,0
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-09,1,0,4,4,3,56965,3
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2023-09,0,0,0,4,3,41563,0
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-09,2,0,1,3,2,71180,4
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-09,2,0,2,4,4,70240,9
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-09,1,0,3,5,2,36427,6
+E0122,Cruz Somoza,Ventas,Business Development,2023-09,2,0,1,4,4,43567,1
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-09,1,0,0,3,3,54318,4
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2023-09,1,0,3,4,2,63888,1
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2023-09,1,0,3,4,3,43497,2
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-09,1,0,3,4,4,64350,4
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-09,3,0,0,4,7,17814,2
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-09,3,0,0,4,3,68100,7
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-09,2,0,0,4,5,36636,3
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2023-09,1,0,1,4,4,37737,1
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2023-09,3,0,2,4,12,32739,0
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-09,2,0,1,4,17,60949,5
+E0151,Sara Ribera Jurado,Finanzas,Analista,2023-09,2,0,2,4,11,25035,0
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-09,3,0,0,3,9,39684,2
+E0167,Nuria del España,Finanzas,Finance Manager,2023-09,0,0,2,3,10,48958,6
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-09,1,0,2,4,2,53238,7
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2023-09,0,0,0,4,3,43766,0
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-09,1,0,0,4,4,67073,5
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-09,2,0,1,4,3,56227,7
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2023-09,1,0,1,3,3,64200,0
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-09,1,0,2,4,7,57240,10
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-09,1,0,0,4,2,73028,3
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-09,0,0,0,4,3,43529,2
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-09,1,0,0,4,4,67234,5
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-09,1,0,2,4,8,51314,8
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-09,0,0,3,4,3,59935,2
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2023-09,1,0,2,3,1,54286,1
+E0201,Abigaíl Querol,Operaciones,Analyst,2023-09,4,0,2,4,7,54531,1
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-09,3,0,0,4,4,41820,9
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-09,1,0,0,4,6,22661,10
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-09,1,0,0,4,3,56914,3
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2023-10,2,0,2,4,9,65477,2
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-10,1,0,1,4,20,56752,4
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2023-10,1,0,1,4,9,61093,2
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2023-10,2,0,1,4,2,78518,1
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-10,3,0,0,5,12,47479,10
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-10,4,0,1,4,6,84041,10
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-10,4,0,1,5,10,65451,4
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-10,1,0,1,4,6,67927,6
+E0016,Esteban Cruz Colomer,IT,QA,2023-10,1,0,0,4,7,66026,12
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-10,1,0,0,5,10,87610,7
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-10,4,0,1,5,13,51539,4
+E0033,Gilberto Maestre Gual,IT,QA,2023-10,1,0,1,5,8,63891,9
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-10,2,0,0,4,6,60856,6
+E0039,Amaya Calderón Carrasco,IT,QA,2023-10,1,0,1,4,9,47778,8
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-10,2,0,1,4,7,77042,9
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2023-10,1,0,2,4,4,52959,0
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-10,0,0,1,4,6,38825,5
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-10,1,0,2,4,3,10861,4
+E0055,Gerónimo Peñas,Marketing,Designer,2023-10,0,0,1,4,2,17628,10
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-10,1,0,0,5,4,38728,9
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-10,0,0,1,4,1,32261,4
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2023-10,2,0,0,4,5,60523,0
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-10,1,0,1,4,5,62064,11
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-10,1,0,2,5,7,50152,4
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-10,0,0,0,4,7,29084,9
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-10,0,0,0,4,2,43613,10
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-10,0,0,1,4,1,55943,11
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-10,1,0,1,3,3,44265,8
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-10,1,0,2,4,6,66698,6
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-10,1,0,3,4,4,58393,6
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-10,2,0,0,4,3,35184,4
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-10,0,0,1,4,3,54950,9
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-10,0,0,2,4,5,39468,12
+E0100,Virginia Amigó García,Ventas,Business Development,2023-10,0,0,2,4,5,36266,8
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-10,2,0,1,4,3,38129,5
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-10,1,0,0,4,6,64291,9
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2023-10,1,0,1,4,1,22585,1
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-10,0,0,2,4,7,56965,4
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2023-10,1,0,2,4,5,41563,1
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-10,1,0,0,4,6,71180,5
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-10,1,0,3,5,3,70240,10
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-10,1,0,0,4,3,36427,7
+E0122,Cruz Somoza,Ventas,Business Development,2023-10,0,0,1,4,3,43567,2
+E0123,Ainara de Mena,Ventas,Business Development,2023-10,3,0,3,4,2,37047,0
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-10,3,0,0,4,5,54318,5
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2023-10,2,0,0,4,5,63888,2
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2023-10,1,0,0,5,4,38613,0
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2023-10,2,0,1,4,5,43497,3
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-10,1,0,1,3,8,64350,5
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-10,3,0,1,4,6,17814,3
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-10,1,0,0,5,5,68100,8
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-10,4,0,0,5,5,36636,4
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2023-10,1,0,4,5,5,20036,0
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2023-10,1,0,2,5,1,37737,2
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2023-10,2,0,1,4,10,32739,1
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-10,1,0,1,5,6,60949,6
+E0151,Sara Ribera Jurado,Finanzas,Analista,2023-10,0,0,2,4,10,25035,1
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-10,1,0,0,5,13,39684,3
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2023-10,0,0,2,4,9,72834,0
+E0164,Kike Lucas Varela,Finanzas,Controller,2023-10,3,0,1,4,9,65152,0
+E0167,Nuria del España,Finanzas,Finance Manager,2023-10,0,0,3,4,11,48958,7
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-10,1,0,2,5,6,53238,8
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2023-10,1,0,2,4,3,43766,1
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-10,1,0,1,4,2,67073,6
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-10,0,0,0,4,2,56227,8
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2023-10,2,0,0,4,4,64200,1
+E0182,Anselma del Pina,Operaciones,Supervisor,2023-10,3,1,0,4,4,57240,11
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-10,0,0,0,4,2,73028,4
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-10,2,0,0,4,6,43529,3
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-10,2,0,1,4,3,67234,6
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-10,1,0,0,4,6,51314,9
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-10,2,0,2,5,1,59935,3
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2023-10,2,0,2,4,5,54286,2
+E0201,Abigaíl Querol,Operaciones,Analyst,2023-10,2,0,1,3,3,54531,2
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-10,3,0,1,4,2,41820,10
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-10,2,0,1,4,4,22661,11
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-10,1,0,2,4,2,56914,4
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2023-11,2,0,1,4,12,65477,3
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-11,2,0,0,5,5,56752,5
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2023-11,1,0,1,5,7,61093,3
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2023-11,3,0,1,4,8,78518,2
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-11,0,0,2,5,8,47479,11
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-11,3,0,1,4,10,84041,11
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-11,0,0,0,4,5,65451,5
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-11,2,0,0,4,10,67927,7
+E0016,Esteban Cruz Colomer,IT,QA,2023-11,0,0,2,4,6,66026,13
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-11,2,0,1,5,7,87610,8
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-11,4,0,0,4,5,51539,5
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2023-11,2,0,4,4,9,87200,0
+E0033,Gilberto Maestre Gual,IT,QA,2023-11,2,0,1,4,10,63891,10
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-11,1,0,1,3,7,60856,7
+E0039,Amaya Calderón Carrasco,IT,QA,2023-11,0,0,0,5,7,47778,9
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-11,4,0,1,4,7,77042,10
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2023-11,5,0,0,4,4,52959,1
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-11,0,0,3,5,5,38825,6
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-11,2,0,1,5,4,10861,6
+E0055,Gerónimo Peñas,Marketing,Designer,2023-11,3,0,1,4,1,17628,11
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-11,0,0,1,5,4,38728,11
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-11,0,0,2,4,2,32261,5
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2023-11,1,0,1,4,7,60523,1
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-11,3,0,2,4,2,62064,12
+E0067,Marita Pina Palomino,Marketing,Social Media,2023-11,1,0,2,5,2,77448,0
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-11,1,0,1,5,1,50152,5
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-11,1,0,3,5,3,29084,10
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-11,0,0,2,4,6,43613,11
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-11,0,0,2,4,4,55943,12
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-11,1,0,2,4,6,44265,9
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2023-11,0,0,2,4,5,29123,0
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-11,2,0,0,4,5,66698,7
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2023-11,2,0,1,4,6,68591,0
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-11,0,0,2,4,9,58393,7
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2023-11,1,0,1,3,4,53304,0
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-11,2,0,0,4,4,35184,5
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-11,3,0,1,4,1,54950,10
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-11,3,0,1,4,3,39468,13
+E0100,Virginia Amigó García,Ventas,Business Development,2023-11,4,0,2,4,4,36266,9
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-11,1,0,2,5,8,38129,6
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-11,4,0,0,4,5,64291,10
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2023-11,3,0,0,4,4,22585,2
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-11,0,0,0,4,7,56965,5
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2023-11,3,0,0,4,10,41563,2
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-11,2,0,0,3,4,71180,6
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2023-11,2,0,0,3,0,44599,0
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-11,7,0,2,3,2,70240,11
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-11,0,0,3,4,4,36427,8
+E0122,Cruz Somoza,Ventas,Business Development,2023-11,0,0,0,4,2,43567,3
+E0123,Ainara de Mena,Ventas,Business Development,2023-11,2,0,2,4,3,37047,1
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-11,1,0,2,4,8,54318,6
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2023-11,2,0,0,4,5,63888,3
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2023-11,1,0,3,4,4,38613,1
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2023-11,2,0,0,4,3,43497,4
+E0133,René Solana,Ventas,Business Development,2023-11,1,0,3,4,6,42628,0
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-11,1,0,1,4,4,64350,6
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-11,1,0,0,5,1,17814,4
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-11,1,0,1,5,6,68100,9
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-11,1,0,1,5,3,36636,5
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2023-11,0,0,0,5,6,20036,1
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2023-11,4,0,2,5,4,37737,3
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2023-11,0,0,0,4,8,32739,2
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-11,0,0,2,4,4,60949,7
+E0151,Sara Ribera Jurado,Finanzas,Analista,2023-11,2,0,0,5,13,25035,3
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-11,2,0,2,4,13,39684,4
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2023-11,2,0,2,4,5,72834,1
+E0164,Kike Lucas Varela,Finanzas,Controller,2023-11,2,0,0,4,4,65152,1
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2023-11,1,0,1,4,7,51144,0
+E0167,Nuria del España,Finanzas,Finance Manager,2023-11,2,0,1,4,12,48958,8
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-11,3,0,0,4,6,53238,9
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2023-11,1,0,1,4,1,43766,2
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-11,2,0,1,4,6,67073,7
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-11,2,0,0,4,4,56227,9
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2023-11,2,0,1,4,3,64200,2
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-11,2,0,0,5,1,73028,5
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-11,1,0,1,4,2,43529,4
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-11,4,0,1,4,4,67234,7
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-11,1,0,2,4,6,51314,10
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-11,0,0,0,5,4,59935,4
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2023-11,3,0,0,4,4,54286,3
+E0201,Abigaíl Querol,Operaciones,Analyst,2023-11,0,0,0,4,5,54531,3
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-11,0,0,1,3,3,41820,11
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-11,1,0,0,5,3,22661,12
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-11,1,0,2,4,5,56914,5
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2023-12,2,0,2,4,4,65477,4
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2023-12,1,0,1,5,3,56752,6
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2023-12,3,0,1,4,14,61093,4
+E0005,María Colomer Abad,IT,DevOps,2023-12,3,0,2,5,8,52758,0
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2023-12,2,0,0,4,8,78518,3
+E0008,Ciriaco Real,IT,Desarrollador Sr,2023-12,3,0,3,5,10,47479,12
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2023-12,1,0,1,4,7,84041,12
+E0012,Cruz Rincón Ros,IT,PM Técnico,2023-12,0,0,5,4,7,65451,6
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2023-12,2,0,1,5,5,67927,8
+E0016,Esteban Cruz Colomer,IT,QA,2023-12,1,0,1,4,7,66026,14
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2023-12,2,0,1,5,6,87610,9
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2023-12,1,0,1,4,11,51539,6
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2023-12,2,0,2,4,6,46864,0
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2023-12,1,0,1,4,8,87200,1
+E0033,Gilberto Maestre Gual,IT,QA,2023-12,1,0,2,4,8,63891,11
+E0038,Adelaida de Robledo,IT,PM Técnico,2023-12,1,0,3,4,9,60856,8
+E0039,Amaya Calderón Carrasco,IT,QA,2023-12,3,0,0,4,6,47778,10
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2023-12,1,0,3,4,3,77042,11
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2023-12,2,0,4,5,0,52959,2
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2023-12,0,0,1,4,5,38825,7
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2023-12,1,0,2,5,6,10861,7
+E0055,Gerónimo Peñas,Marketing,Designer,2023-12,3,0,0,4,2,17628,12
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2023-12,1,0,1,3,6,38728,12
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2023-12,2,0,1,5,4,32261,6
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2023-12,1,0,0,4,1,60523,2
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2023-12,2,0,3,5,5,62064,13
+E0067,Marita Pina Palomino,Marketing,Social Media,2023-12,3,0,1,4,5,77448,1
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2023-12,3,0,1,4,3,50152,6
+E0076,Pánfilo del Torrent,Marketing,Social Media,2023-12,1,0,1,4,4,29084,11
+E0079,Jesús Varela Barco,Ventas,Account Manager,2023-12,1,0,0,4,0,43613,12
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2023-12,2,0,2,3,3,55943,13
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2023-12,1,0,1,3,2,44265,10
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2023-12,2,0,3,4,5,29123,1
+E0085,Amaro Ugarte,Ventas,Business Development,2023-12,2,0,2,4,2,49938,0
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2023-12,4,0,1,3,5,66698,8
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2023-12,1,0,2,4,4,68591,1
+E0090,Isabela Prieto,Ventas,Sales Rep,2023-12,4,0,1,4,3,58393,8
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2023-12,2,0,0,4,4,53304,1
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2023-12,0,0,0,4,4,35184,6
+E0095,Paz de Asensio,Ventas,Sales Manager,2023-12,1,0,2,4,7,54950,11
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2023-12,0,0,2,4,7,39468,14
+E0100,Virginia Amigó García,Ventas,Business Development,2023-12,1,0,2,4,8,36266,10
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2023-12,3,0,2,4,1,38129,7
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2023-12,2,0,3,4,6,64291,11
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2023-12,3,0,0,4,5,22585,3
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2023-12,2,0,0,4,3,56965,6
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2023-12,1,0,1,4,3,41563,3
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2023-12,2,0,0,4,6,71180,7
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2023-12,0,0,1,4,3,44599,1
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2023-12,0,0,0,4,3,70240,12
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2023-12,0,0,0,4,4,36427,9
+E0122,Cruz Somoza,Ventas,Business Development,2023-12,0,0,0,3,6,43567,4
+E0123,Ainara de Mena,Ventas,Business Development,2023-12,3,0,0,4,5,37047,2
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2023-12,2,0,0,5,4,54318,7
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2023-12,1,0,2,4,2,63888,4
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2023-12,4,0,1,4,2,38613,2
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2023-12,1,0,4,5,4,43497,5
+E0133,René Solana,Ventas,Business Development,2023-12,2,0,2,4,1,42628,1
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2023-12,2,0,0,4,5,64350,7
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2023-12,1,0,0,5,6,17814,5
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2023-12,0,0,0,5,5,68100,10
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2023-12,2,0,2,4,2,36636,6
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2023-12,2,0,1,4,4,20036,2
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2023-12,4,0,0,5,3,37737,4
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2023-12,1,0,1,4,7,32739,3
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2023-12,3,0,3,4,6,60949,8
+E0151,Sara Ribera Jurado,Finanzas,Analista,2023-12,0,0,0,4,5,25035,4
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2023-12,3,0,1,4,10,39684,5
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2023-12,3,0,0,5,6,72834,2
+E0163,María Manuela Muro,Finanzas,Controller,2023-12,3,0,1,4,9,57864,0
+E0164,Kike Lucas Varela,Finanzas,Controller,2023-12,3,0,2,5,10,65152,2
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2023-12,2,0,1,3,9,51144,1
+E0167,Nuria del España,Finanzas,Finance Manager,2023-12,2,0,1,4,11,48958,9
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2023-12,3,0,0,4,3,53238,10
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2023-12,2,0,2,4,8,43766,3
+E0178,Aristides Gomis,Operaciones,Supervisor,2023-12,3,0,0,4,3,67073,8
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2023-12,2,0,0,4,8,56227,10
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2023-12,1,0,1,4,0,64200,3
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2023-12,0,0,1,4,4,73028,6
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2023-12,4,0,2,3,3,43529,5
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2023-12,1,0,0,4,1,67234,8
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2023-12,1,0,1,4,2,51314,11
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2023-12,2,0,1,5,8,59935,5
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2023-12,3,0,1,4,4,54286,4
+E0201,Abigaíl Querol,Operaciones,Analyst,2023-12,1,0,2,4,2,54531,4
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2023-12,1,0,0,4,7,41820,12
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2023-12,2,0,2,4,2,22661,13
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2023-12,3,0,2,4,1,56914,6
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-01,2,0,3,4,6,65477,5
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-01,1,0,1,4,6,56752,7
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-01,2,0,1,5,5,61093,5
+E0005,María Colomer Abad,IT,DevOps,2024-01,2,0,2,4,8,52758,1
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-01,1,0,0,4,14,78518,4
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-01,1,0,0,4,15,47479,13
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-01,1,0,1,4,4,84041,13
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-01,1,0,1,4,9,65451,7
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-01,2,0,1,4,9,67927,9
+E0016,Esteban Cruz Colomer,IT,QA,2024-01,3,0,1,5,9,66026,15
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-01,3,0,0,5,14,87610,10
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-01,1,0,2,4,8,51539,7
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-01,0,0,4,4,4,46864,1
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-01,1,0,6,5,9,79520,0
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-01,1,0,2,4,7,87200,2
+E0033,Gilberto Maestre Gual,IT,QA,2024-01,2,0,2,4,8,63891,12
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-01,2,0,2,4,12,60856,9
+E0039,Amaya Calderón Carrasco,IT,QA,2024-01,1,0,2,4,5,47778,11
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-01,0,0,1,4,6,77042,12
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-01,2,0,4,4,5,96229,0
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-01,2,0,2,4,3,52959,3
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-01,1,0,4,5,5,38825,8
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-01,1,0,1,4,3,10861,8
+E0055,Gerónimo Peñas,Marketing,Designer,2024-01,0,0,0,4,5,17628,13
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-01,2,0,0,5,6,38728,13
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-01,2,0,2,5,4,32261,7
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-01,5,0,1,4,7,60523,3
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-01,2,0,2,4,7,62064,14
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-01,3,0,1,5,3,77448,2
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-01,2,0,2,5,9,50152,7
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-01,1,0,5,4,5,27357,0
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-01,1,0,3,5,5,29084,12
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-01,2,0,2,4,5,43613,13
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-01,0,0,2,4,6,55943,14
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-01,4,0,4,3,9,44265,11
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-01,0,0,2,4,2,29123,3
+E0085,Amaro Ugarte,Ventas,Business Development,2024-01,2,0,4,5,4,49938,1
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-01,2,0,0,4,2,66698,9
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-01,1,0,0,4,4,68591,2
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-01,1,0,1,4,3,58393,9
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-01,5,0,1,4,3,53304,2
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-01,3,0,4,4,3,35184,7
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-01,1,0,2,5,4,54950,12
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2024-01,2,0,0,4,1,39468,15
+E0100,Virginia Amigó García,Ventas,Business Development,2024-01,3,0,3,4,2,36266,11
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-01,3,0,3,4,7,38129,8
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-01,0,0,2,4,4,64291,12
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-01,2,0,3,4,4,22585,4
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-01,1,0,2,5,4,56965,7
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-01,2,0,5,4,5,41563,4
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-01,2,0,1,4,2,71180,8
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-01,1,0,1,4,4,44599,2
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-01,2,0,2,4,5,70240,13
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-01,4,0,2,5,7,36427,10
+E0122,Cruz Somoza,Ventas,Business Development,2024-01,1,0,2,3,2,43567,5
+E0123,Ainara de Mena,Ventas,Business Development,2024-01,2,0,4,5,4,37047,3
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-01,1,0,2,4,5,54318,8
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-01,1,0,1,4,3,63888,5
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-01,1,0,0,4,8,38613,3
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-01,0,0,1,4,7,43497,6
+E0133,René Solana,Ventas,Business Development,2024-01,2,0,2,4,6,42628,2
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-01,1,0,0,3,4,64350,9
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-01,2,0,2,4,3,17814,6
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-01,0,0,1,4,4,68100,11
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-01,4,0,1,4,6,36636,7
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-01,2,0,1,4,3,20036,3
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-01,5,0,4,5,3,37737,5
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-01,3,0,1,5,7,49093,0
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-01,3,0,2,5,3,32739,4
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2024-01,3,0,1,4,10,60949,9
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-01,1,0,2,4,10,25035,5
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-01,1,0,3,5,3,39684,6
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-01,0,0,0,4,8,72834,3
+E0163,María Manuela Muro,Finanzas,Controller,2024-01,2,0,1,4,9,57864,1
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-01,2,0,1,4,9,65152,3
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-01,6,0,2,4,5,51144,2
+E0167,Nuria del España,Finanzas,Finance Manager,2024-01,1,0,1,4,9,48958,10
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-01,1,0,1,4,10,53238,11
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-01,4,0,2,4,9,43766,4
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-01,0,0,2,3,5,67073,9
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-01,2,0,2,4,1,56227,12
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-01,1,0,1,4,1,64200,4
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-01,1,0,3,4,3,73028,7
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-01,0,0,1,4,6,60642,0
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-01,3,0,1,4,4,43529,6
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-01,5,0,1,4,3,67234,9
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-01,2,0,0,4,4,69529,0
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-01,0,0,0,4,4,51314,12
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-01,1,0,1,4,2,68019,0
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-01,2,0,0,4,6,59935,6
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-01,2,0,0,5,4,54286,5
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-01,0,0,0,4,5,54531,5
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-01,0,0,4,5,4,41820,13
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-01,1,0,1,4,3,22661,14
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-01,1,0,1,3,4,56914,8
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-02,0,0,5,4,7,65477,6
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-02,5,0,1,4,10,56752,8
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-02,1,0,1,5,5,61093,6
+E0005,María Colomer Abad,IT,DevOps,2024-02,2,0,0,4,13,52758,2
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-02,6,0,1,3,9,78518,5
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-02,3,0,0,5,3,47479,14
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-02,4,0,3,4,7,84041,14
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-02,2,0,1,5,14,65451,8
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-02,1,0,3,4,6,67927,10
+E0016,Esteban Cruz Colomer,IT,QA,2024-02,2,0,0,4,8,66026,16
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-02,1,0,1,5,11,87610,11
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-02,3,0,3,4,10,51539,8
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-02,0,0,1,4,4,46864,2
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-02,2,0,4,5,8,79520,1
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-02,2,0,1,4,9,87200,3
+E0033,Gilberto Maestre Gual,IT,QA,2024-02,1,0,3,5,7,63891,13
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-02,5,0,2,4,6,60856,10
+E0039,Amaya Calderón Carrasco,IT,QA,2024-02,1,0,1,4,9,47778,12
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-02,1,0,3,4,4,77042,13
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-02,4,0,1,4,6,96229,2
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-02,1,0,2,4,4,52959,4
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-02,2,0,1,5,5,38825,9
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-02,1,0,2,5,3,10861,9
+E0055,Gerónimo Peñas,Marketing,Designer,2024-02,4,0,4,5,3,17628,14
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-02,1,0,1,5,2,38728,14
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-02,2,0,3,5,3,32261,8
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-02,2,0,2,4,3,60523,4
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-02,2,0,3,4,1,62064,15
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-02,2,0,2,4,6,77448,3
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-02,1,0,2,4,7,50152,8
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-02,1,0,1,5,3,27357,1
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-02,0,0,2,5,0,29084,13
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-02,3,0,3,4,6,43613,14
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-02,0,0,2,3,4,55943,15
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-02,0,0,2,4,2,44265,12
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-02,2,0,1,5,5,29123,4
+E0085,Amaro Ugarte,Ventas,Business Development,2024-02,5,0,1,4,3,49938,2
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-02,0,0,0,4,4,66698,10
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-02,3,0,4,4,4,68591,3
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-02,4,0,4,4,2,58393,10
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-02,1,0,2,4,6,53304,3
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-02,4,0,4,4,3,35184,8
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-02,0,0,1,4,3,54950,13
+E0099,Ámbar Agustín Lumbreras,Ventas,Account Manager,2024-02,2,1,3,4,5,39468,16
+E0100,Virginia Amigó García,Ventas,Business Development,2024-02,3,0,1,4,0,36266,12
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-02,0,0,5,4,4,38129,9
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-02,2,0,1,4,4,64291,14
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-02,1,0,2,4,3,22585,6
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-02,4,0,2,4,3,56965,8
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-02,1,0,1,4,2,41563,5
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-02,0,0,2,4,7,71180,9
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-02,1,0,2,4,5,44599,3
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-02,3,0,1,5,4,70240,14
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-02,1,0,2,3,5,36427,11
+E0122,Cruz Somoza,Ventas,Business Development,2024-02,1,0,3,4,3,43567,6
+E0123,Ainara de Mena,Ventas,Business Development,2024-02,3,0,3,4,2,37047,4
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-02,3,0,1,3,2,54318,9
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-02,1,0,1,4,4,63888,6
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-02,3,0,2,5,6,38613,4
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-02,3,0,2,4,6,43497,7
+E0133,René Solana,Ventas,Business Development,2024-02,0,0,6,4,2,42628,3
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-02,4,0,3,5,4,64350,10
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-02,1,0,2,5,4,17814,7
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-02,2,0,1,4,2,68100,12
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-02,2,0,4,5,4,36636,8
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-02,3,0,2,5,4,20036,4
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-02,1,0,0,5,1,37737,6
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-02,1,0,1,4,9,49093,2
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-02,3,0,3,4,14,32739,5
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2024-02,0,0,3,4,10,60949,10
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-02,0,0,2,5,8,25035,6
+E0152,Nacio Camacho,Finanzas,Controller,2024-02,1,0,3,4,10,67921,0
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-02,4,0,6,5,4,39684,7
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-02,3,0,1,4,13,72834,4
+E0163,María Manuela Muro,Finanzas,Controller,2024-02,0,0,0,4,8,57864,2
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-02,3,0,3,4,6,65152,4
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-02,3,0,1,4,6,51144,3
+E0167,Nuria del España,Finanzas,Finance Manager,2024-02,0,0,2,4,9,48958,11
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-02,2,0,6,5,10,53238,12
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-02,2,0,0,4,7,43766,5
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-02,1,0,4,5,2,67073,10
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-02,1,0,2,4,3,56227,13
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-02,0,0,2,3,3,64200,5
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-02,1,0,2,4,3,73028,8
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-02,2,0,1,4,6,60642,1
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-02,0,0,0,4,3,43529,7
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-02,1,0,0,4,1,67234,10
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-02,1,0,4,4,2,69529,2
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-02,2,0,1,4,7,51314,13
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-02,0,0,4,4,4,68019,1
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-02,2,0,1,4,3,59935,7
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-02,1,0,4,4,7,54286,6
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-02,3,0,0,4,4,54531,6
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-02,2,0,3,5,9,41820,14
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-02,1,0,0,3,4,22661,15
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-02,2,0,0,4,4,56914,9
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-03,1,0,3,5,6,65477,7
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-03,0,0,2,4,8,56752,9
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-03,1,0,0,5,8,61093,7
+E0005,María Colomer Abad,IT,DevOps,2024-03,1,0,3,5,7,52758,3
+E0006,Ileana Imelda Guerrero Llorens,IT,Desarrollador Sr,2024-03,0,0,2,5,6,50879,0
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-03,0,0,2,5,6,78518,6
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-03,0,0,3,4,8,47479,15
+E0009,Gerónimo Nicolás Castells,IT,PM Técnico,2024-03,2,0,2,4,5,66400,0
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-03,1,0,0,4,4,84041,15
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-03,0,0,2,4,9,65451,9
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-03,4,0,1,4,11,67927,11
+E0015,Oriana Macías Baena,IT,Arquitecto,2024-03,1,0,5,5,16,61201,0
+E0016,Esteban Cruz Colomer,IT,QA,2024-03,2,0,2,3,6,66026,17
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-03,2,0,0,4,8,87610,12
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-03,2,0,0,4,4,51539,9
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-03,3,0,0,4,9,46864,3
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-03,3,0,4,5,10,79520,2
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-03,2,0,1,5,7,87200,4
+E0029,Jose Angel del Pujadas,IT,PM Técnico,2024-03,1,0,1,4,6,67798,0
+E0033,Gilberto Maestre Gual,IT,QA,2024-03,1,0,1,4,6,63891,14
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-03,0,0,6,5,17,60856,11
+E0039,Amaya Calderón Carrasco,IT,QA,2024-03,0,0,1,5,11,47778,13
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-03,3,0,2,4,8,77042,14
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-03,1,0,2,4,8,96229,2
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-03,2,0,1,4,6,52959,5
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-03,1,0,2,4,5,38825,10
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-03,3,0,2,4,5,10861,10
+E0055,Gerónimo Peñas,Marketing,Designer,2024-03,0,0,3,5,5,17628,15
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-03,2,0,0,4,3,38728,15
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-03,4,0,2,4,6,32261,9
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-03,2,0,2,5,1,60523,5
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-03,3,0,1,4,9,62064,16
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-03,2,0,1,4,1,77448,4
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-03,0,0,3,5,5,50152,9
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-03,0,0,1,4,6,27357,2
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-03,2,0,0,5,5,29084,14
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-03,2,0,1,4,7,43613,15
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-03,0,0,1,4,5,55943,16
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-03,1,0,3,4,2,44265,13
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-03,1,0,0,3,6,29123,5
+E0085,Amaro Ugarte,Ventas,Business Development,2024-03,0,0,1,4,8,49938,3
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-03,0,0,0,4,1,66698,11
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-03,0,0,2,4,3,68591,4
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-03,0,0,1,4,2,58393,11
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-03,1,0,4,4,1,53304,4
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-03,1,0,4,3,5,35184,9
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-03,3,0,3,4,5,54950,14
+E0100,Virginia Amigó García,Ventas,Business Development,2024-03,0,1,3,5,3,36266,13
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-03,1,0,2,4,3,38129,10
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-03,1,0,2,4,6,64291,14
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-03,2,0,2,3,7,22585,6
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-03,1,0,0,4,3,56965,9
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-03,2,0,0,3,4,41563,6
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-03,3,0,0,4,5,71180,10
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-03,1,0,2,3,5,44599,4
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-03,1,0,1,4,6,70240,15
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-03,0,0,1,4,7,36427,12
+E0122,Cruz Somoza,Ventas,Business Development,2024-03,1,0,0,4,2,43567,7
+E0123,Ainara de Mena,Ventas,Business Development,2024-03,1,0,3,4,8,37047,5
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-03,1,0,0,4,8,54318,10
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-03,1,0,5,4,4,63888,7
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-03,3,0,1,4,5,38613,5
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-03,1,0,4,4,5,43497,8
+E0133,René Solana,Ventas,Business Development,2024-03,0,0,0,4,0,42628,4
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-03,2,0,2,4,3,64350,11
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-03,1,0,1,5,2,17814,8
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-03,1,0,4,5,3,68100,13
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-03,1,0,2,4,2,36636,9
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-03,3,0,2,4,1,20036,5
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-03,2,0,1,4,6,37737,7
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-03,1,0,2,4,10,49093,2
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-03,0,0,0,4,4,32739,6
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2024-03,1,0,1,4,11,60949,11
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-03,1,0,3,4,7,25035,7
+E0152,Nacio Camacho,Finanzas,Controller,2024-03,2,0,1,4,10,67921,1
+E0153,Dorotea Huguet Valero,Finanzas,Analista,2024-03,3,0,1,4,4,62549,0
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-03,1,0,1,3,15,39684,8
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-03,3,0,0,4,12,72834,5
+E0163,María Manuela Muro,Finanzas,Controller,2024-03,0,0,0,4,11,57864,3
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-03,2,0,3,4,9,65152,5
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-03,2,0,1,4,9,51144,4
+E0167,Nuria del España,Finanzas,Finance Manager,2024-03,3,0,2,5,7,48958,12
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-03,3,0,0,4,5,53238,13
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-03,2,0,1,3,6,43766,6
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-03,1,0,3,4,6,67073,11
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-03,1,0,2,4,1,56227,14
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-03,0,0,1,4,3,64200,6
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-03,1,0,4,4,2,73028,9
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-03,2,0,1,4,1,60642,2
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-03,1,0,2,5,3,43529,8
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-03,4,0,6,4,5,67234,11
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-03,1,0,5,4,3,69529,2
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-03,0,0,3,5,0,51314,14
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-03,0,0,1,4,7,68019,2
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-03,1,0,0,3,5,59935,8
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-03,0,0,4,5,4,54286,7
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-03,1,0,3,4,5,54531,7
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-03,1,0,4,4,3,41820,15
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-03,0,0,4,4,2,22661,16
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-03,2,0,4,4,7,56914,10
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-04,0,0,1,3,10,65477,8
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-04,2,0,0,4,4,56752,10
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-04,0,0,2,5,9,61093,8
+E0005,María Colomer Abad,IT,DevOps,2024-04,0,0,1,3,11,52758,4
+E0006,Ileana Imelda Guerrero Llorens,IT,Desarrollador Sr,2024-04,2,0,2,4,10,50879,1
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-04,2,0,1,4,2,78518,7
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-04,1,0,0,4,7,47479,16
+E0009,Gerónimo Nicolás Castells,IT,PM Técnico,2024-04,2,0,0,5,7,66400,1
+E0010,Kike Ayala Girona,IT,Desarrollador Jr,2024-04,0,0,0,4,4,44763,0
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-04,2,0,2,4,16,84041,16
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-04,1,0,1,3,5,65451,10
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-04,2,0,1,4,11,67927,12
+E0015,Oriana Macías Baena,IT,Arquitecto,2024-04,1,0,2,4,9,61201,1
+E0016,Esteban Cruz Colomer,IT,QA,2024-04,0,0,2,3,10,66026,18
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-04,2,0,0,4,10,87610,13
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-04,1,0,1,4,9,51539,10
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-04,2,0,0,4,11,46864,4
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-04,0,0,0,4,8,79520,3
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-04,3,0,0,5,8,87200,5
+E0029,Jose Angel del Pujadas,IT,PM Técnico,2024-04,3,0,0,4,8,67798,1
+E0033,Gilberto Maestre Gual,IT,QA,2024-04,1,0,0,4,11,63891,15
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-04,2,0,0,4,12,60856,12
+E0039,Amaya Calderón Carrasco,IT,QA,2024-04,2,0,1,4,11,47778,14
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-04,0,0,0,5,5,77042,15
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-04,2,0,1,5,11,96229,4
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-04,3,0,0,5,2,52959,6
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-04,2,0,2,4,2,38825,11
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-04,1,0,6,4,2,10861,11
+E0055,Gerónimo Peñas,Marketing,Designer,2024-04,1,0,3,5,1,17628,16
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-04,2,0,2,4,5,38728,16
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-04,2,0,4,4,6,32261,10
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-04,3,0,0,4,7,60523,6
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-04,1,0,0,4,3,62064,17
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-04,1,0,0,4,3,77448,5
+E0068,Conrado de Múñiz,Marketing,SEO Specialist,2024-04,2,0,1,5,4,61915,0
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-04,0,0,0,4,3,50152,10
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-04,2,0,2,5,4,27357,3
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-04,1,0,0,4,2,29084,15
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-04,1,0,6,5,8,43613,16
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-04,2,0,2,3,3,55943,17
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-04,1,0,3,5,3,44265,14
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-04,1,0,2,4,3,29123,6
+E0085,Amaro Ugarte,Ventas,Business Development,2024-04,0,0,2,4,2,49938,4
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-04,1,0,3,4,5,66698,12
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-04,1,0,2,3,2,68591,5
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-04,0,0,1,4,6,58393,12
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-04,1,0,1,5,5,53304,5
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-04,1,0,1,4,8,35184,10
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-04,2,0,3,4,3,54950,15
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-04,1,0,0,4,2,38129,11
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-04,2,0,2,4,4,64291,16
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-04,1,0,1,4,4,22585,8
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-04,3,0,3,4,3,56965,10
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-04,0,0,2,4,5,41563,7
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-04,2,0,1,4,8,71180,11
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-04,1,0,1,4,2,44599,5
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-04,3,0,2,4,3,70240,16
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-04,0,0,2,4,7,36427,13
+E0122,Cruz Somoza,Ventas,Business Development,2024-04,3,0,1,4,6,43567,8
+E0123,Ainara de Mena,Ventas,Business Development,2024-04,1,0,2,4,3,37047,6
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-04,2,0,0,4,8,54318,11
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-04,1,0,1,3,2,63888,8
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-04,0,0,1,4,2,38613,6
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-04,2,0,3,4,1,43497,9
+E0133,René Solana,Ventas,Business Development,2024-04,3,0,2,4,4,42628,5
+E0134,Ariel Cueto Pérez,Ventas,Sales Rep,2024-04,2,0,1,4,5,39621,0
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-04,1,0,0,4,8,64350,12
+E0137,Ceferino Galán Cerro,RRHH,Recruiter,2024-04,4,0,1,4,4,54738,0
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-04,1,0,0,4,5,17814,9
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-04,2,0,2,4,4,68100,14
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-04,1,0,1,4,5,36636,10
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-04,0,0,2,5,6,20036,6
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-04,4,0,1,5,5,37737,8
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-04,4,0,3,4,8,49093,4
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-04,1,0,3,5,8,32739,7
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2024-04,1,0,5,5,6,60949,12
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-04,0,0,2,4,5,25035,8
+E0152,Nacio Camacho,Finanzas,Controller,2024-04,1,0,0,4,6,67921,2
+E0153,Dorotea Huguet Valero,Finanzas,Analista,2024-04,1,0,1,5,6,62549,1
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-04,1,0,0,4,6,39684,9
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-04,0,0,0,4,2,72834,6
+E0163,María Manuela Muro,Finanzas,Controller,2024-04,3,0,3,4,9,57864,4
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-04,1,0,0,4,8,65152,6
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-04,4,0,1,4,10,51144,5
+E0167,Nuria del España,Finanzas,Finance Manager,2024-04,4,0,1,4,9,48958,13
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-04,2,0,1,4,14,53238,14
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-04,3,0,0,4,4,43766,7
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-04,1,0,0,4,3,67073,12
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-04,0,0,1,4,3,56227,15
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-04,4,0,1,4,6,64200,7
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-04,3,0,1,4,2,73028,10
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-04,1,0,1,4,3,60642,3
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-04,1,0,1,5,7,43529,9
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-04,0,0,1,4,2,67234,12
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-04,0,0,0,3,2,69529,4
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-04,4,0,1,4,6,51314,15
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-04,3,0,1,4,3,68019,3
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-04,0,0,3,5,2,59935,9
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-04,4,0,1,4,3,54286,8
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-04,2,0,0,4,1,54531,8
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-04,1,0,1,4,6,41820,16
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-04,1,0,1,4,7,22661,17
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-04,1,0,3,4,1,56914,11
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-05,3,0,3,5,9,65477,9
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-05,0,0,1,4,10,56752,11
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-05,3,0,1,4,7,61093,9
+E0005,María Colomer Abad,IT,DevOps,2024-05,4,0,1,4,7,52758,5
+E0006,Ileana Imelda Guerrero Llorens,IT,Desarrollador Sr,2024-05,1,0,0,3,10,50879,2
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-05,4,0,0,4,10,78518,8
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-05,0,0,2,5,9,47479,17
+E0009,Gerónimo Nicolás Castells,IT,PM Técnico,2024-05,5,0,4,4,12,66400,2
+E0010,Kike Ayala Girona,IT,Desarrollador Jr,2024-05,0,0,1,4,11,44763,1
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-05,1,0,1,4,9,84041,17
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-05,2,0,2,4,8,65451,11
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-05,2,0,1,4,5,67927,13
+E0015,Oriana Macías Baena,IT,Arquitecto,2024-05,2,0,1,4,5,61201,2
+E0016,Esteban Cruz Colomer,IT,QA,2024-05,2,0,3,4,13,66026,19
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-05,3,0,4,5,13,87610,14
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-05,0,0,0,4,6,51539,11
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-05,1,0,2,4,7,46864,5
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-05,0,0,2,4,14,79520,4
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-05,1,0,0,4,5,87200,6
+E0029,Jose Angel del Pujadas,IT,PM Técnico,2024-05,2,0,3,5,9,67798,2
+E0030,Ainara Murcia Ibarra,IT,Arquitecto,2024-05,3,0,0,4,10,81638,0
+E0033,Gilberto Maestre Gual,IT,QA,2024-05,2,0,0,4,4,63891,16
+E0034,Gervasio del Gabaldón,IT,Arquitecto,2024-05,3,0,1,5,5,59333,0
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-05,1,0,0,4,11,60856,13
+E0039,Amaya Calderón Carrasco,IT,QA,2024-05,2,0,1,4,7,47778,15
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-05,2,0,0,4,6,77042,16
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-05,0,0,2,4,11,96229,5
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-05,2,0,3,5,5,52959,7
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-05,3,0,2,4,5,38825,12
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-05,1,0,2,4,5,10861,12
+E0055,Gerónimo Peñas,Marketing,Designer,2024-05,2,0,0,5,9,17628,17
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-05,4,0,0,4,3,38728,17
+E0057,Pío Farré Carpio,Marketing,Marketing Manager,2024-05,1,0,2,5,1,24388,0
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-05,0,0,2,4,7,32261,11
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-05,4,0,2,5,3,60523,7
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-05,6,0,3,5,6,62064,18
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-05,1,0,2,4,4,77448,6
+E0068,Conrado de Múñiz,Marketing,SEO Specialist,2024-05,0,0,1,4,5,61915,1
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-05,1,0,2,5,4,50152,11
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-05,2,0,0,4,4,27357,4
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-05,3,0,0,4,4,29084,16
+E0078,Javi Guardia Barranco,Ventas,Sales Manager,2024-05,2,0,0,3,2,46662,0
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-05,0,0,1,4,2,43613,17
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-05,4,0,0,4,5,55943,18
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-05,1,0,1,4,5,44265,15
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-05,1,0,0,4,3,29123,7
+E0085,Amaro Ugarte,Ventas,Business Development,2024-05,1,0,0,3,3,49938,5
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-05,4,0,1,4,3,66698,13
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-05,0,0,0,4,6,68591,6
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-05,1,0,0,4,4,58393,13
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-05,3,0,2,4,2,53304,6
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-05,1,0,1,4,2,35184,11
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-05,0,0,1,4,7,54950,16
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-05,1,0,0,3,6,38129,12
+E0102,Felipa Izaguirre Domínguez,Ventas,Business Development,2024-05,0,0,0,4,1,45914,0
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-05,1,0,2,4,6,64291,17
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-05,1,0,0,4,2,22585,9
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-05,2,0,0,4,4,56965,11
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-05,2,0,0,4,6,41563,8
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-05,1,0,4,3,5,71180,12
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-05,2,0,2,4,5,44599,6
+E0118,Osvaldo Rodolfo Vélez Varela,Ventas,Account Manager,2024-05,2,0,1,5,3,33761,0
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-05,0,0,1,4,1,70240,17
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-05,0,0,0,4,2,36427,14
+E0122,Cruz Somoza,Ventas,Business Development,2024-05,1,0,1,3,3,43567,9
+E0123,Ainara de Mena,Ventas,Business Development,2024-05,1,0,0,4,3,37047,7
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-05,1,0,4,3,4,54318,12
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-05,1,0,1,4,3,63888,9
+E0127,Manolo Santos-Laguna,Ventas,Sales Manager,2024-05,1,0,0,4,4,73475,0
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-05,5,0,0,3,4,38613,7
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-05,2,0,1,4,5,43497,10
+E0133,René Solana,Ventas,Business Development,2024-05,1,0,1,4,7,42628,6
+E0134,Ariel Cueto Pérez,Ventas,Sales Rep,2024-05,2,0,1,4,3,39621,1
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-05,1,0,0,5,5,64350,13
+E0136,Elba del Naranjo,RRHH,HR Business Partner,2024-05,3,0,2,4,5,58191,0
+E0137,Ceferino Galán Cerro,RRHH,Recruiter,2024-05,1,0,0,4,3,54738,1
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-05,1,0,0,5,3,17814,10
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-05,1,0,1,4,3,68100,15
+E0140,Américo González Rios,RRHH,HR Business Partner,2024-05,1,0,0,3,2,52760,0
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-05,3,0,1,5,2,36636,11
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-05,1,0,1,4,6,20036,7
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-05,1,0,2,4,6,37737,9
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-05,1,0,2,5,9,49093,5
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-05,1,0,0,4,5,32739,8
+E0150,Luciano Huertas Huerta,Finanzas,Controller,2024-05,0,1,3,5,5,60949,13
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-05,0,0,1,4,12,25035,9
+E0152,Nacio Camacho,Finanzas,Controller,2024-05,0,0,1,3,4,67921,3
+E0153,Dorotea Huguet Valero,Finanzas,Analista,2024-05,2,0,1,4,11,62549,2
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-05,4,0,1,4,6,39684,10
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-05,2,0,0,4,10,72834,7
+E0163,María Manuela Muro,Finanzas,Controller,2024-05,0,0,1,4,7,57864,5
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-05,2,0,2,4,6,65152,7
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-05,1,0,0,5,4,51144,6
+E0167,Nuria del España,Finanzas,Finance Manager,2024-05,0,0,1,4,6,48958,14
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-05,3,0,0,4,4,53238,15
+E0175,Apolonia Gámez,Finanzas,Analista,2024-05,0,0,0,4,8,59964,0
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-05,2,0,3,4,4,43766,8
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-05,0,0,1,4,4,67073,13
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-05,1,0,0,4,1,56227,16
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-05,1,0,1,5,4,64200,8
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-05,2,0,2,5,5,73028,11
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-05,0,0,1,3,4,60642,4
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-05,1,0,2,4,2,43529,10
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-05,0,0,0,5,3,67234,13
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-05,2,0,2,3,1,69529,5
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-05,1,0,1,4,4,51314,16
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-05,3,0,2,4,8,68019,4
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-05,4,0,2,4,1,59935,10
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-05,4,0,1,3,2,54286,9
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-05,3,0,4,4,8,54531,9
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-05,1,0,1,4,2,41820,17
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-05,2,0,0,4,4,22661,18
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-05,0,0,0,4,5,56914,12
+E0002,Mar Carbonell Borrego,IT,Desarrollador Jr,2024-06,3,0,0,4,6,65477,10
+E0003,Florentino Carrillo Sales,IT,Desarrollador Jr,2024-06,4,0,3,5,8,56752,12
+E0004,Matilde Amat Alvarado,IT,PM Técnico,2024-06,3,0,0,4,13,61093,10
+E0005,María Colomer Abad,IT,DevOps,2024-06,2,0,1,4,8,52758,6
+E0006,Ileana Imelda Guerrero Llorens,IT,Desarrollador Sr,2024-06,2,0,2,4,11,50879,3
+E0007,Mireia Mosquera Duran,IT,Desarrollador Sr,2024-06,1,0,3,5,8,78518,9
+E0008,Ciriaco Real,IT,Desarrollador Sr,2024-06,1,0,1,4,5,47479,18
+E0009,Gerónimo Nicolás Castells,IT,PM Técnico,2024-06,2,0,0,4,7,66400,3
+E0010,Kike Ayala Girona,IT,Desarrollador Jr,2024-06,1,0,0,3,13,44763,2
+E0011,José Manuel Urrutia Cadenas,IT,PM Técnico,2024-06,0,0,2,5,7,84041,18
+E0012,Cruz Rincón Ros,IT,PM Técnico,2024-06,1,0,4,4,9,65451,12
+E0014,Isidora Adriana Pagès Franco,IT,Desarrollador Jr,2024-06,1,0,1,4,2,67927,14
+E0015,Oriana Macías Baena,IT,Arquitecto,2024-06,3,0,3,4,6,61201,3
+E0016,Esteban Cruz Colomer,IT,QA,2024-06,4,0,2,4,4,66026,20
+E0017,Ainara de Colomer,IT,Desarrollador Jr,2024-06,0,0,1,4,7,87610,15
+E0018,Úrsula Cámara Alfonso,IT,Desarrollador Jr,2024-06,1,0,0,4,9,51539,12
+E0021,Geraldo Manuel Albero,IT,Desarrollador Sr,2024-06,0,0,2,4,9,46864,6
+E0022,Rafa Cal-Enríquez,IT,Arquitecto,2024-06,1,0,2,4,11,79520,5
+E0028,Obdulia Angélica Gomez Bernal,IT,PM Técnico,2024-06,2,0,2,4,10,87200,7
+E0029,Jose Angel del Pujadas,IT,PM Técnico,2024-06,3,0,1,4,7,67798,3
+E0030,Ainara Murcia Ibarra,IT,Arquitecto,2024-06,1,0,1,5,10,81638,1
+E0033,Gilberto Maestre Gual,IT,QA,2024-06,4,0,0,4,7,63891,17
+E0034,Gervasio del Gabaldón,IT,Arquitecto,2024-06,3,0,2,4,4,59333,1
+E0038,Adelaida de Robledo,IT,PM Técnico,2024-06,0,0,0,4,4,60856,14
+E0039,Amaya Calderón Carrasco,IT,QA,2024-06,0,0,0,4,5,47778,16
+E0044,Ileana Isa Cañizares Mancebo,IT,DevOps,2024-06,2,0,1,4,4,77042,17
+E0045,Rosario Mesa Garzón,IT,Desarrollador Jr,2024-06,1,0,2,5,12,96229,6
+E0050,Luisa Oliveras Cerdá,Marketing,SEO Specialist,2024-06,2,0,2,4,2,52959,8
+E0052,Erasmo Viña Palau,Marketing,SEO Specialist,2024-06,1,0,2,4,2,38825,13
+E0053,Amaya Garay Guitart,Marketing,Content Creator,2024-06,2,0,1,5,2,10861,13
+E0055,Gerónimo Peñas,Marketing,Designer,2024-06,2,0,3,5,6,17628,18
+E0056,Milagros Esperanza Echeverría Andreu,Marketing,Content Creator,2024-06,2,0,1,4,3,38728,18
+E0057,Pío Farré Carpio,Marketing,Marketing Manager,2024-06,1,0,0,4,6,24388,1
+E0059,Erasmo Manzano Montalbán,Marketing,Designer,2024-06,2,0,0,5,3,32261,12
+E0062,Esperanza Solé-Durán,Marketing,SEO Specialist,2024-06,1,0,1,4,2,60523,8
+E0066,Lilia Leire Barragán Cabrero,Marketing,Content Creator,2024-06,0,0,0,5,4,62064,19
+E0067,Marita Pina Palomino,Marketing,Social Media,2024-06,4,0,1,4,2,77448,7
+E0068,Conrado de Múñiz,Marketing,SEO Specialist,2024-06,1,0,1,4,2,61915,2
+E0074,Eduardo Almeida Calderon,Marketing,Marketing Manager,2024-06,2,0,1,4,3,50152,12
+E0075,Eusebia Anastasia Campoy Hierro,Marketing,SEO Specialist,2024-06,2,0,0,4,4,27357,5
+E0076,Pánfilo del Torrent,Marketing,Social Media,2024-06,0,0,0,4,4,29084,17
+E0078,Javi Guardia Barranco,Ventas,Sales Manager,2024-06,3,0,2,4,5,46662,1
+E0079,Jesús Varela Barco,Ventas,Account Manager,2024-06,1,0,0,4,4,43613,18
+E0082,Lorenza Tamayo Espada,Ventas,Account Manager,2024-06,2,0,2,3,9,55943,19
+E0083,Atilio Amaya Andrés,Ventas,Account Manager,2024-06,1,0,2,3,3,44265,16
+E0084,Herberto Llopis Cortina,Ventas,Account Manager,2024-06,2,0,3,4,3,29123,8
+E0085,Amaro Ugarte,Ventas,Business Development,2024-06,0,0,2,4,4,49938,6
+E0088,Custodio Uribe-Gil,Ventas,Account Manager,2024-06,1,0,1,4,2,66698,14
+E0089,Merche Cazorla-Dávila,Ventas,Sales Manager,2024-06,2,0,1,4,5,68591,7
+E0090,Isabela Prieto,Ventas,Sales Rep,2024-06,2,0,0,4,7,58393,14
+E0091,Heriberto del Cuevas,Ventas,Account Manager,2024-06,0,0,2,4,3,53304,7
+E0092,Amarilis Tovar Navarro,Ventas,Sales Rep,2024-06,1,0,1,4,2,35184,12
+E0095,Paz de Asensio,Ventas,Sales Manager,2024-06,1,0,1,4,3,54950,17
+E0101,Aristides Sanchez Tolosa,Ventas,Business Development,2024-06,0,0,4,4,3,38129,13
+E0102,Felipa Izaguirre Domínguez,Ventas,Business Development,2024-06,0,0,1,4,5,45914,1
+E0105,Néstor Guerra Llobet,Ventas,Account Manager,2024-06,1,0,2,4,3,64291,18
+E0108,Esperanza Bartolomé Amigó,Ventas,Business Development,2024-06,1,0,2,4,4,22585,10
+E0111,Cleto Guijarro Mateo,Ventas,Account Manager,2024-06,0,0,0,3,4,56965,13
+E0115,Eduardo Valera Rosado,Ventas,Sales Rep,2024-06,1,0,1,4,3,41563,9
+E0116,Socorro Oliver Guzmán,Ventas,Sales Rep,2024-06,3,0,1,4,5,71180,13
+E0117,Bárbara Moreno Valenzuela,Ventas,Account Manager,2024-06,0,0,0,4,3,44599,7
+E0118,Osvaldo Rodolfo Vélez Varela,Ventas,Account Manager,2024-06,1,0,3,4,7,33761,1
+E0119,Rubén Llobet Jordán,Ventas,Business Development,2024-06,5,0,4,4,4,46893,0
+E0120,Raúl Pardo Vázquez,Ventas,Sales Rep,2024-06,1,0,2,4,4,70240,18
+E0121,Dafne Briones Ferrera,Ventas,Business Development,2024-06,0,0,1,4,4,36427,15
+E0122,Cruz Somoza,Ventas,Business Development,2024-06,0,0,2,4,9,43567,11
+E0123,Ainara de Mena,Ventas,Business Development,2024-06,2,0,1,3,7,37047,8
+E0125,Julieta Delia Dávila Riera,Ventas,Sales Rep,2024-06,5,0,0,4,2,54318,13
+E0126,Bruno Hurtado-Gual,Ventas,Sales Rep,2024-06,2,0,1,4,2,63888,10
+E0127,Manolo Santos-Laguna,Ventas,Sales Manager,2024-06,1,0,0,4,2,73475,1
+E0129,Teodoro Miró Chico,Ventas,Sales Rep,2024-06,0,0,1,4,2,38613,8
+E0130,Araceli Giménez Gallardo,Ventas,Sales Manager,2024-06,1,0,2,4,5,43497,11
+E0133,René Solana,Ventas,Business Development,2024-06,1,0,2,5,4,42628,7
+E0134,Ariel Cueto Pérez,Ventas,Sales Rep,2024-06,0,0,1,4,2,39621,2
+E0135,Pacífica Llopis Cabeza,Ventas,Sales Manager,2024-06,2,0,1,4,4,64350,14
+E0136,Elba del Naranjo,RRHH,HR Business Partner,2024-06,3,0,2,5,4,58191,1
+E0137,Ceferino Galán Cerro,RRHH,Recruiter,2024-06,2,0,3,5,5,54738,2
+E0138,Marcos Naranjo Ribas,RRHH,Compensation Analyst,2024-06,1,0,2,5,4,17814,11
+E0139,Cirino Lamas Palau,RRHH,HR Business Partner,2024-06,0,0,1,4,3,68100,16
+E0140,Américo González Rios,RRHH,HR Business Partner,2024-06,1,0,0,4,3,52760,1
+E0144,Sosimo Íñigo Otero Gárate,RRHH,Compensation Analyst,2024-06,4,0,0,4,5,36636,12
+E0145,Salomé del Sanmartín,RRHH,HR Manager,2024-06,2,0,1,4,5,20036,8
+E0146,Pascuala Vicens Amores,RRHH,Recruiter,2024-06,3,0,1,4,4,37737,10
+E0148,Godofredo Pastor Cabeza,Finanzas,Finance Manager,2024-06,0,0,0,4,15,49093,6
+E0149,Victorino Valderrama Márquez,Finanzas,Finance Manager,2024-06,0,0,3,4,7,32739,9
+E0151,Sara Ribera Jurado,Finanzas,Analista,2024-06,2,0,1,4,9,25035,10
+E0152,Nacio Camacho,Finanzas,Controller,2024-06,2,0,0,4,6,67921,4
+E0153,Dorotea Huguet Valero,Finanzas,Analista,2024-06,3,0,0,4,12,62549,3
+E0160,Sabas Benavente Fabregat,Finanzas,Controller,2024-06,1,0,1,4,8,39684,11
+E0162,Armando Tur Gonzalo,Finanzas,Auditor,2024-06,2,0,2,4,9,72834,8
+E0163,María Manuela Muro,Finanzas,Controller,2024-06,3,0,1,3,9,57864,6
+E0164,Kike Lucas Varela,Finanzas,Controller,2024-06,3,0,0,4,6,65152,8
+E0166,Gaspar Camino-Andres,Finanzas,Auditor,2024-06,3,0,0,5,10,51144,7
+E0167,Nuria del España,Finanzas,Finance Manager,2024-06,4,0,2,5,5,48958,15
+E0172,Clementina Pedrosa-Pombo,Finanzas,Controller,2024-06,1,0,0,4,9,51493,0
+E0174,Amado Segarra-Carranza,Finanzas,Finance Manager,2024-06,0,0,0,4,7,53238,16
+E0175,Apolonia Gámez,Finanzas,Analista,2024-06,2,0,0,4,4,59964,1
+E0176,Luz Chico Peinado,Operaciones,Coordinador,2024-06,0,0,0,4,5,43766,9
+E0178,Aristides Gomis,Operaciones,Supervisor,2024-06,2,0,1,4,4,67073,14
+E0179,Chucho Bautista Franco,Operaciones,Supervisor,2024-06,2,0,0,4,3,56227,17
+E0181,Irma Almagro Peláez,Operaciones,Coordinador,2024-06,1,0,3,4,5,64200,9
+E0184,Roldán Díez-Parejo,Operaciones,Operations Manager,2024-06,1,0,1,4,4,73028,12
+E0185,Angelita Casanovas Feijoo,Operaciones,Supervisor,2024-06,1,0,2,4,4,60642,5
+E0188,Imelda Perelló Cornejo,Operaciones,Analyst,2024-06,2,0,0,4,5,43529,11
+E0189,Daniel Milla Palmer,Operaciones,Coordinador,2024-06,2,0,1,4,5,67234,14
+E0191,Julieta Conesa-Tejedor,Operaciones,Analyst,2024-06,3,0,0,4,0,78326,0
+E0192,Camilo Castro Morera,Operaciones,Coordinador,2024-06,2,0,0,3,10,69529,6
+E0193,Coral Garriga Ramirez,Operaciones,Analyst,2024-06,3,0,0,4,3,51314,17
+E0194,Aníbal Valentín Ribera Yuste,Operaciones,Analyst,2024-06,0,0,1,4,8,68019,5
+E0195,Purificación Carmona Losada,Operaciones,Coordinador,2024-06,0,0,2,4,3,59935,11
+E0198,Miguel Ángel Soler Castell,Operaciones,Analyst,2024-06,1,0,2,5,5,54286,10
+E0200,Judith Bonilla Fuentes,Operaciones,Analyst,2024-06,1,0,1,4,3,69622,0
+E0201,Abigaíl Querol,Operaciones,Analyst,2024-06,2,0,1,4,4,54531,10
+E0203,Severiano Arcos-Bosch,Operaciones,Supervisor,2024-06,2,0,2,3,5,41820,18
+E0205,Loreto Perla Pedro Rubio,Operaciones,Supervisor,2024-06,4,0,0,4,4,22661,19
+E0210,Rosario Aránzazu Armengol Luna,Operaciones,Coordinador,2024-06,1,0,1,4,3,56914,13
